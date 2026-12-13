@@ -205,7 +205,8 @@ export const level9: Level = {
   maxStars: 3,
   unlocked: false,
   completed: false,
-  optimalMoves: 8,
+  // the text asks for the coins: the route that picks up both is 10 moves, and it earns three stars
+  optimalMoves: 10,
 };
 
 export const level10: Level = {
@@ -227,7 +228,8 @@ export const level10: Level = {
   maxStars: 3,
   unlocked: false,
   completed: false,
-  optimalMoves: 8,
+  // the text asks for the coins: the route that picks up both is 12 moves, and it earns three stars
+  optimalMoves: 12,
 };
 
 // ===== Skogens hjälpare (11-14): uppdrag på vägen =====
@@ -391,7 +393,7 @@ export const level17: Level = {
 export const level18: Level = {
   id: 18,
   name: 'Vart går roboten?',
-  description: 'Läs koden. Peka var du tror roboten hamnar – tryck sedan KÖR!',
+  description: 'Läs koden. Tänk ut var roboten hamnar – tryck sedan KÖR!',
   gridSize: 5,
   grid: [
     [H(), P(), P(), G(), G()],
